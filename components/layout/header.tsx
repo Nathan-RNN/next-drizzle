@@ -46,12 +46,6 @@ export function Header() {
           >
             Login
           </Link>
-          <Link
-            className={buttonVariants({ variant: "outline" })}
-            href="/auth/"
-          >
-            Sign up
-          </Link>
         </div>
       </div>
     </div>

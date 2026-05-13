@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import ReactQueryClientProvider from "@/components/providers/ReactQueryClientProvider";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { Header } from "@/components/layout/header";
+import { Toaster } from "@/components/ui/sonner";
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
@@ -54,6 +55,7 @@ export default function RootLayout({
           >
             <Header />
             {children}
+            <Toaster richColors />
           </ThemeProvider>
         </ReactQueryClientProvider>
       </body>
